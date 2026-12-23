@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "sequence",
+      "conclusion": "The target requires one natural-valued sequence that satisfies the entire recurrence and the limit, so finite prefixes cannot witness the existential quantifier.",
+      "definitions": "The target requires one natural-valued sequence that satisfies the entire recurrence and the limit, so finite prefixes cannot witness the existential quantifier.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "initial",
+      "conclusion": "The normalization specifies the term at index zero as zero, with the recurrence beginning at the transition to index one.",
+      "definitions": "The normalization specifies the term at index zero as zero, with the recurrence beginning at the transition to index one.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "inner",
+      "conclusion": "The first bound requires the current value to be at most the current index, allowing the nested lookup within the constructed prefix.",
+      "definitions": "The first bound requires the current value to be at most the current index, allowing the nested lookup within the constructed prefix.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "outer",
+      "conclusion": "The second bound requires the squared nested value to be at most the current index. This gives an ordinary nonnegative predecessor before Lean's natural subtraction.",
+      "definitions": "The second bound requires the squared nested value to be at most the current index. This gives an ordinary nonnegative predecessor before Lean's natural subtraction.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "step",
+      "conclusion": "The next term is one plus the existing term at the predecessor index. This agrees with the earlier-node description and preserves the source recurrence.",
+      "definitions": "The next term is one plus the existing term at the predecessor index. This agrees with the earlier-node description and preserves the source recurrence.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "ratio",
+      "conclusion": "The denominator is the exact positive scale stated on line twelve at every positive index. Lean's defined value at index zero does not affect an eventual limit.",
+      "definitions": "The denominator is the exact positive scale stated on line twelve at every positive index. Lean's defined value at index zero does not affect an eventual limit.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first three transitions use parent indices zero, zero and one. The quotient at zero does not matter since the sequence limit is evaluated at large indices.",
+      "clause": "convergence",
+      "conclusion": "The ratio must tend to one as the natural index tends to infinity. The continuous approximation is verified independently and does not assert that this discrete limit exists.",
+      "definitions": "The ratio must tend to one as the natural index tends to infinity. The continuous approximation is verified independently and does not assert that this discrete limit exists.",
+      "dependencies": "The assigned Lean statement elaborated in the pinned environment. The source record and available formalization were checked directly; the continuous calculation uses positive square roots and the discrete checks use the guarded indices.",
+      "hypotheses": "The proof comparison keeps the original distinction between guarded natural-number recurrence and the separate real continuous model. No estimate about finite samples is assumed to prove totality.",
+      "nonvacuity": "The guarded replay matched the 83 printed terms and all 10,001 indices in the separate reported table. This checks finite applicability without establishing all natural indices.",
+      "quantifiers": "One natural-valued sequence satisfies the guards and step for every natural index and has the stated limit.",
+      "scope_and_credit": "Cestnik poses the exact asymptotic. The pinned Formal Conjectures statement is the same open claim with a partial recurrence, and the Open Math Agents reduction retains two premises.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6c3aa1d86d71686a7b9eae4a814712ca24bc719fbf8befdaea48f2eb31e83122",
+  "repository": "lean4human/L4H-20261223-190048-4F0E-CestnikNestedRecurrenceSquareRootGrowth",
+  "reviewer_operation": "site-review-ol8rO5XXfz6ESRyy4ofeNklr4EOMaGzCJe76rm3jkl4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposed target covers the guarded total sequence and the exact discrete asymptotic in Cestnik's edition. Neither finite verification nor a continuous balance establishes that limit. The separate clause entries match the complete assigned excerpts and Lean fragments in their original order.",
+  "source_digest": "39f6fa34bf25fba6c601ce00b72b382bde3d6cbf6e5963eea3cacfca716f2b20",
+  "target_id": "proposition"
+}
